@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusGig - Find Campus Services Instantly</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">CampusGig</a>
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="listings.html">Browse</a>
+            <a href="dashboard.html">Dashboard</a>
+            <button id="themeToggle" class="theme-toggle-btn" title="Toggle Light/Dark Theme">🌙</button>
+            <div class="notification-bell" id="notifBell">
+                🔔 <span class="badge" id="notifCount">3</span>
+                <div class="notif-dropdown" id="notifDropdown">
+                    <p>📢 Booking with Kwame accepted</p>
+                    <p>⭐ Rate Ama's service</p>
+                    <p>💬 New message from Kofi</p>
+                </div>
+            </div>
+            <a href="login.html" class="btn btn-outline btn-sm">Login</a>
+            <a href="register.html" class="btn btn-primary btn-sm">Sign Up</a>
+        </div>
+    </nav>
+
+    <section style="background: linear-gradient(135deg, var(--primary), var(--primary-hover)); color: white; padding: 5rem 2rem; text-align: center;">
+        <div style="max-width: 800px; margin: 0 auto;">
+            <h1 style="font-size: 3rem; font-weight: 700; letter-spacing: -1px; margin-bottom: 1rem;">Find Campus Services Instantly</h1>
+            <p style="font-size: 1.25rem; opacity: 0.9; margin-bottom: 2.5rem;">Tutoring, Design, Laundry, and more — by students, for students.</p>
+            
+            <div style="max-width: 600px; margin: 0 auto; display: flex; gap: 12px; background: rgba(255,255,255,0.15); padding: 8px; border-radius: 40px; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);">
+                <input type="text" id="heroSearch" placeholder="What service do you need?" style="flex: 1; padding: 14px 24px; border-radius: 30px; border: none; font-size: 1rem; outline: none; background: var(--card); color: var(--text);">
+                <button class="btn btn-secondary" style="border-radius: 30px; padding: 0 28px;" onclick="window.location.href='listings.html?search='+document.getElementById('heroSearch').value">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1.5rem; letter-spacing: -0.3px;">Popular Categories</h2>
+        <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+            <a href="listings.html?search=Tutoring" class="btn btn-outline btn-sm" style="border-radius: 20px; border-color: var(--border); color: var(--text-light);">💻 Tutoring</a>
+            <a href="listings.html?search=Design" class="btn btn-outline btn-sm" style="border-radius: 20px; border-color: var(--border); color: var(--text-light);">🎨 Graphics & Design</a>
+            <a href="listings.html?search=Laundry" class="btn btn-outline btn-sm" style="border-radius: 20px; border-color: var(--border); color: var(--text-light);">🧺 Laundry</a>
+            <a href="listings.html?search=Delivery" class="btn btn-outline btn-sm" style="border-radius: 20px; border-color: var(--border); color: var(--text-light);">📦 Delivery</a>
+            <a href="listings.html?search=Writing" class="btn btn-outline btn-sm" style="border-radius: 20px; border-color: var(--border); color: var(--text-light);">📝 Writing</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1.5rem; letter-spacing: -0.3px;">Featured Gigs</h2>
+        <div class="grid" id="featuredGrid"></div>
+        <div class="text-center" style="margin-top: 3rem;">
+            <a href="listings.html" class="btn btn-outline" style="border-color: var(--border); color: var(--text);">View All Services</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

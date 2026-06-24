@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ========================================================
+   🎨 THEME VARIABLES MATRIX (Sage, Plum, Gold & Lavender)
+   ======================================================== */
+:root {
+    /* --- Core Accents (Boutique Artisan Palette) --- */
+    --primary: #87A99C;        /* Soft Sage Green */
+    --primary-hover: #6E9084;  /* Muted Forest Sage */
+    --secondary: #D4AF37;      /* Warm Metallic Gold Accent */
+    --success: #10B981;
+    --danger: #EF4444;
+    
+    /* --- Light Mode Bases --- */
+    --bg: #F7F5F8;             /* Lavender-Tinted Off-White Ground */
+    --card: #FFFFFF;           /* Pure White Sheet Units */
+    --text: #2A1B28;           /* Deep Plum for Ultra-Premium Typography */
+    --text-light: #6B7280;     /* Muted Charcoal Gray */
+    --border: rgba(234, 228, 238, 0.9); /* Delicate Lavender-Tinged Border */
+    --nav-bg: rgba(255, 255, 255, 0.85);
+
+    /* --- Physics & Elevation --- */
+    --radius-sm: 8px;
+    --radius: 16px;
+    --shadow-sm: 0 1px 2px rgba(42, 27, 40, 0.03);
+    --shadow: 0 10px 25px -5px rgba(42, 27, 40, 0.03), 0 8px 10px -6px rgba(0, 0, 0, 0.02);
+    --shadow-hover: 0 20px 25px -5px rgba(135, 169, 156, 0.15);
+    --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* --- Dark Mode Override Variables --- */
+[data-theme="dark"] {
+    --bg: #160F15;             /* Velvet Midnight Plum Void */
+    --card: #20161F;           /* Deep Plum Card Fill */
+    --text: #F5EEF6;           /* Creamy Lavender Ice White Text */
+    --text-light: #CBB9CD;     /* Frosted Soft Lavender Muted Text */
+    --border: rgba(203, 185, 205, 0.08);
+    --nav-bg: rgba(32, 22, 31, 0.85);
+    --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
+    --shadow-hover: 0 20px 25px -5px rgba(135, 169, 156, 0.2);
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    min-height: 100vh;
+    transition: background var(--transition), color var(--transition);
+}
+
+a { text-decoration: none; color: var(--primary); transition: var(--transition); }
+
+/* === Navbar Configuration === */
+.navbar {
+    background: var(--nav-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 0.75rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    transition: var(--transition);
+}
+.navbar .logo { font-size: 1.4rem; font-weight: 700; letter-spacing: -0.5px; color: var(--text); }
+.navbar .nav-links { display: flex; gap: 1.75rem; align-items: center; }
+.navbar .nav-links a { color: var(--text-light); font-weight: 500; font-size: 0.95rem; }
+.navbar .nav-links a:hover, .navbar .nav-links a.active { color: var(--primary); }
+
+/* Theme Toggle Trigger Mechanism */
+.theme-toggle-btn {
+    background: transparent;
+    border: 1px solid var(--border);
+    cursor: pointer;
+    font-size: 1.1rem;
+    padding: 6px 10px;
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+    color: var(--text);
+}
+.theme-toggle-btn:hover { background: rgba(135, 169, 156, 0.08); border-color: var(--primary); }
+
+/* === Buttons Core Style Matrix === */
+.btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    padding: 10px 20px; border-radius: var(--radius-sm); border: 1px solid transparent;
+    cursor: pointer; font-weight: 600; font-size: 0.9rem; transition: var(--transition);
+}
+.btn:hover { transform: translateY(-1px); }
+.btn-primary { background: var(--primary); color: #2A1B28; }
+.btn-primary:hover { background: var(--primary-hover); box-shadow: 0 8px 20px rgba(135, 169, 156, 0.25); }
+.btn-secondary { background: var(--secondary); color: #2A1B28; }
+.btn-outline { background: transparent; border: 1.5px solid var(--primary); color: var(--primary); }
+.btn-outline:hover { background: rgba(135, 169, 156, 0.05); }
+.btn-sm { padding: 6px 12px; font-size: 0.8rem; border-radius: 6px; }
+
+/* === Cards Ecosystem Layout === */
+.card { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); border: 1px solid var(--border); overflow: hidden; transition: var(--transition); }
+.card:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); }
+.card img { width: 100%; height: 180px; object-fit: cover; }
+.card-body { padding: 1.25rem; }
+.card-title { font-size: 1.1rem; font-weight: 600; margin-bottom: 0.4rem; color: var(--text); }
+.card-text { color: var(--text-light); font-size: 0.9rem; margin-bottom: 1rem; }
+.card-footer { display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.25rem; border-top: 1px solid var(--border); background: var(--card); }
+.price { font-weight: 700; color: var(--primary); font-size: 1.05rem; }
+.rating { color: var(--secondary); font-weight: 600; font-size: 0.9rem; }
+
+.container { max-width: 1200px; margin: 0 auto; padding: 2.5rem 1.5rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 2rem; }
+
+/* === Form Element Interactivity Handles === */
+.form-group { margin-bottom: 1.25rem; }
+.form-group label { display: block; margin-bottom: 0.4rem; font-weight: 500; font-size: 0.9rem; color: var(--text); }
+.form-group input, .form-group select, .form-group textarea {
+    width: 100%; padding: 11px 16px; border: 1.5px solid var(--border); border-radius: var(--radius-sm);
+    font-size: 0.95rem; font-family: inherit; color: var(--text); background-color: var(--card); transition: var(--transition);
+}
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    outline: none; border-color: var(--primary); box-shadow: 0 0 0 4px rgba(135, 169, 156, 0.15);
+}
+
+/* === Notification Dropdown System UI === */
+.notification-bell { position: relative; cursor: pointer; user-select: none; }
+.notification-bell .badge { position: absolute; top: -5px; right: -5px; background: var(--danger); color: white; font-size: 0.65rem; font-weight: 700; padding: 2px 5px; border-radius: 20px; border: 2px solid var(--card); }
+.notif-dropdown { position: absolute; top: calc(100% + 15px); right: -10px; background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); border: 1px solid var(--border); width: 320px; padding: 0.5rem; display: none; flex-direction: column; z-index: 200; }
+.notif-dropdown.show { display: flex; }
+.notif-dropdown p { padding: 0.75rem 1rem; font-size: 0.85rem; border-radius: var(--radius-sm); margin: 0; cursor: pointer; transition: var(--transition); color: var(--text); }
+.notif-dropdown p:hover { background: var(--bg); color: var(--primary); }
+
+/* === Modals Structuring Overlay Layer === */
+.modal-overlay { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(42, 27, 40, 0.5); backdrop-filter: blur(4px); display: none; justify-content: center; align-items: center; z-index: 200; }
+.modal-overlay.active { display: flex; }
+.modal { background: var(--card); padding: 2.25rem; border-radius: var(--radius); box-shadow: var(--shadow); max-width: 480px; width: 90%; }
+
+.hidden { display: none !important; }
+.text-center { text-align: center; }

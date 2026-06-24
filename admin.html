@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - CampusGig</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar" style="background: var(--text); color: white;">
+        <a href="admin.html" class="logo" style="color: white;">CampusGig Admin</a>
+        <div class="nav-links">
+            <a href="index.html" style="color: white;">View Site</a>
+            <a href="login.html" class="btn btn-outline btn-sm" style="color: white; border-color: white;">Logout</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>Admin Dashboard</h1>
+
+        <div class="tabs">
+            <button class="tab-btn active" data-tab="users">👥 Users</button>
+            <button class="tab-btn" data-tab="services">🛠 Services</button>
+            <button class="tab-btn" data-tab="bookings">📅 Bookings</button>
+        </div>
+
+        <div class="tab-content active" id="users">
+            <table style="width:100%; border-collapse: collapse;">
+                <thead>
+                    <tr style="background: var(--bg);">
+                        <th style="padding: 12px; text-align: left;">Name</th>
+                        <th style="padding: 12px; text-align: left;">Email</th>
+                        <th style="padding: 12px; text-align: left;">Role</th>
+                        <th style="padding: 12px; text-align: left;">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 12px;">Ama Serwaa</td>
+                        <td style="padding: 12px;">ama@campus.edu</td>
+                        <td style="padding: 12px;">Provider</td>
+                        <td style="padding: 12px;"><button class="btn btn-danger btn-sm">Suspend</button></td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 12px;">Kofi Mensah</td>
+                        <td style="padding: 12px;">kofi@campus.edu</td>
+                        <td style="padding: 12px;">Customer</td>
+                        <td style="padding: 12px;"><button class="btn btn-danger btn-sm">Suspend</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="tab-content" id="services">
+            <p>All services list (static dummy)</p>
+            <!-- could replicate cards -->
+        </div>
+
+        <div class="tab-content" id="bookings">
+            <p>All bookings overview</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

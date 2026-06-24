@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - CampusGig</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">CampusGig</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="listings.html">Browse</a>
+            <a href="login.html" class="btn btn-outline btn-sm">Login</a>
+        </div>
+    </nav>
+
+    <div style="display: flex; justify-content: center; align-items: center; min-height: 80vh; padding: 2rem;">
+        <div class="card" style="width: 100%; max-width: 450px; padding: 2rem;">
+            <h2 style="text-align: center; margin-bottom: 1.5rem;">Create Account</h2>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="student@campus.edu" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="Min. 6 characters" required>
+                </div>
+                <div class="form-group">
+                    <label>I want to</label>
+                    <select required>
+                        <option value="">Select role</option>
+                        <option value="customer">Hire services (Customer)</option>
+                        <option value="provider">Offer services (Provider)</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Create Account</button>
+                <p style="text-align: center; margin-top: 1rem;">Already have an account? <a href="login.html">Login</a></p>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

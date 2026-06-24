@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard - CampusGig</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">CampusGig</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="listings.html">Browse</a>
+            <a href="dashboard.html" class="active">Dashboard</a>
+            <span style="font-weight: 600; font-size: 0.9rem; color: var(--text);">Joel Akoto</span>
+            <a href="login.html" class="btn btn-outline btn-sm" style="border-color: #E2E8F0; color: var(--text-light);">Logout</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 2.5rem;">
+            <div>
+                <h1 style="font-weight: 700; letter-spacing: -0.5px; margin-bottom: 0.25rem;">Welcome back, Joel!</h1>
+                <p style="color: var(--text-light);">Track your campus appointments and gig revenues here.</p>
+            </div>
+            <div class="card" style="padding: 1rem 1.5rem; border-color: rgba(67, 97, 238, 0.15); box-shadow: var(--shadow-sm); border-radius: var(--radius-sm);">
+                <span style="color: var(--text-light); font-size: 0.85rem; font-weight: 500; display: block; margin-bottom: 2px;">WALLET BALANCE</span>
+                <strong style="color: var(--primary); font-size: 1.5rem; font-weight: 700;">350 Credits</strong>
+            </div>
+        </div>
+
+        <div class="tabs">
+            <button class="tab-btn active" data-tab="myBookings">📋 My Bookings</button>
+            <button class="tab-btn" data-tab="myServices">🛠 My Services (Provider)</button>
+        </div>
+
+        <div class="tab-content active" id="myBookings">
+            <div class="card" style="padding: 1.25rem; margin-bottom: 1rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                <div>
+                    <h3 style="font-size: 1.1rem; font-weight: 600; margin-bottom: 0.4rem;">Math Tutoring with Kwame</h3>
+                    <p style="font-size: 0.85rem; color: var(--text-light);"><span class="badge-status pending">Pending</span> · July 1, 2026, 2:00 PM</p>
+                </div>
+                <button class="btn btn-outline btn-sm" disabled style="color: var(--text-light); border-color: #E2E8F0;">Awaiting Approval</button>
+            </div>
+            
+            <div class="card" style="padding: 1.25rem; margin-bottom: 1rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                <div>
+                    <h3 style="font-size: 1.1rem; font-weight: 600; margin-bottom: 0.4rem;">Laundry Service by Kofi</h3>
+                    <p style="font-size: 0.85rem; color: var(--text-light);"><span class="badge-status accepted">Accepted</span> · June 28, 2026</p>
+                </div>
+                <div style="display: flex; gap: 8px;">
+                    <button class="btn btn-outline btn-sm" style="border-color: #CBD5E1; color: var(--text);">💬 Chat</button>
+                    <button class="btn btn-primary btn-sm" style="background: var(--success);">Mark Completed</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-content" id="myServices">
+            <div style="margin-bottom: 1.5rem;">
+                <button class="btn btn-primary btn-sm">+ Post New Service</button>
+            </div>
+            
+            <div class="card" style="padding: 1.25rem; margin-bottom: 1rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                <div>
+                    <h3 style="font-size: 1.1rem; font-weight: 600; margin-bottom: 0.4rem;">Graphic Design Flyer</h3>
+                    <p style="font-size: 0.85rem; color: var(--text-light);">Booking from <strong>Adwoa</strong> · <span class="badge-status pending">Pending</span> · July 2</p>
+                </div>
+                <div style="display: flex; gap: 8px;">
+                    <button class="btn btn-primary btn-sm" style="background: var(--success);">Accept</button>
+                    <button class="btn btn-outline btn-sm" style="border-color: var(--danger); color: var(--danger);">Reject</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

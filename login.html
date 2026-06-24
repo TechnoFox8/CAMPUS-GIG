@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - CampusGig</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">CampusGig</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="listings.html">Browse</a>
+            <a href="register.html" class="btn btn-outline btn-sm">Sign Up</a>
+        </div>
+    </nav>
+
+    <div style="display: flex; justify-content: center; align-items: center; min-height: 80vh; padding: 2rem;">
+        <div class="card" style="width: 100%; max-width: 420px; padding: 2.5rem 2rem;">
+            <h2 style="text-align: center; margin-bottom: 0.5rem; font-weight: 700; letter-spacing: -0.5px;">Welcome Back</h2>
+            <p style="text-align: center; color: var(--text-light); font-size: 0.9rem; margin-bottom: 2rem;">Log in to access your campus workspace</p>
+            
+            <form id="loginForm">
+                <div class="form-group">
+                    <label>Campus Email Address</label>
+                    <input type="email" placeholder="yourname@campus.edu" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem; padding: 12px;">Verify & Login</button>
+                <p style="text-align: center; margin-top: 1.5rem; font-size: 0.9rem; color: var(--text-light);">Don't have an account? <a href="register.html" style="font-weight:600;">Sign up</a></p>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
